@@ -60,7 +60,6 @@ def runProject():
 
     #Enabling ip_fowarding since its deactivate by default on linux
     r1.cmd('sysctl net.ipv4.ip_forward=1')
-    
 
     
     CLI(net)
